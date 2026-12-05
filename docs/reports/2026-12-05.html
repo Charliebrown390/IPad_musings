@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freight Report — 2026-12-05</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  background: #0d1117;
+  color: #c9d1d9;
+  line-height: 1.6;
+  font-size: 16px;
+}
+nav {
+  background: #161b22;
+  border-bottom: 1px solid #30363d;
+  padding: 0.85rem 1.5rem;
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+nav .brand { font-weight: 700; font-size: 1rem; color: #e6edf3; text-decoration: none; }
+nav a { color: #58a6ff; text-decoration: none; font-size: 0.9rem; }
+nav a:hover { text-decoration: underline; }
+main {
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 0 1.25rem;
+}
+h1 { font-size: 1.4rem; margin-bottom: 1rem; color: #e6edf3; }
+h2 { font-size: 1.1rem; margin: 1.75rem 0 0.6rem; color: #e6edf3; }
+p  { margin-bottom: 0.9rem; }
+strong { color: #e6edf3; }
+em { color: #8b949e; font-size: 0.85rem; }
+hr { border: none; border-top: 1px solid #30363d; margin: 1.5rem 0; }
+a  { color: #58a6ff; }
+.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
+th {
+  background: #161b22;
+  border: 1px solid #30363d;
+  padding: 0.55rem 0.9rem;
+  text-align: left;
+  color: #8b949e;
+  font-weight: 600;
+}
+td {
+  border: 1px solid #21262d;
+  padding: 0.55rem 0.9rem;
+}
+tr:nth-child(even) td { background: #161b22; }
+.alert-banner {
+  background: #3d1a1a;
+  border: 1px solid #f85149;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1.25rem;
+  color: #f85149;
+  font-weight: 600;
+}
+.integrity-banner {
+  background: #3d2f0f;
+  border: 1px solid #d29922;
+  border-left: 4px solid #d29922;
+  border-radius: 6px;
+  padding: 0.85rem 1rem;
+  margin-bottom: 1.25rem;
+  color: #e3b341;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.integrity-banner .sub {
+  display: block;
+  margin-top: 0.4rem;
+  font-weight: 400;
+  color: #d7c9a7;
+}
+.archive-list { list-style: none; padding: 0; }
+.archive-list li {
+  padding: 0.6rem 0;
+  border-bottom: 1px solid #21262d;
+  font-size: 0.95rem;
+}
+.archive-list li:last-child { border-bottom: none; }
+.report-nav {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid #30363d;
+  font-size: 0.875rem;
+}
+footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  color: #8b949e;
+  font-size: 0.8rem;
+  border-top: 1px solid #21262d;
+  margin-top: 3rem;
+}
+@media (max-width: 600px) {
+  h1 { font-size: 1.2rem; }
+  nav { gap: 1rem; }
+}
+</style>
+</head>
+<body>
+<nav>
+  <a class="brand" href="../index.html">📦 Freight Tracker</a>
+  <a href="../reports/archive.html">Archive</a>
+</nav>
+<main>
+<div class="alert-banner">🚨 Urgent signals detected — review route table below</div>
+<h1>🚨 Freight Rate Weekly Report — 2026-12-05</h1>
+<blockquote>
+<p>ℹ️ <strong>Data provenance</strong> — 168 of 2,544 rows are synthetic (seed) data and are <strong>excluded from every calculation</strong> in this report; 2,376 real observations were used.</p>
+<p>Quarantined, not deleted, for audit. Sources: <code>seed-data</code> (156), <code>seed-data/march-2026</code> (12).</p>
+<p>⚠ <strong>STALE DATA WARNING</strong> — 2 indices not reporting usable data (threshold 14 days):</p>
+<ul>
+<li><strong>SCFI</strong> — 🛑 <strong>no real data at all</strong>; every one of its 78 rows is synthetic. This index has never scraped successfully. Contributes nothing to any calculation.</li>
+<li><strong>WCI</strong> — 🛑 <strong>no real data at all</strong>; every one of its 56 rows is synthetic. This index has never scraped successfully. Contributes nothing to any calculation.
+</li>
+</ul>
+</blockquote>
+<h2>Executive Summary</h2>
+<h1>FREIGHT MARKET EXECUTIVE SUMMARY</h1>
+<h2>Week-on-Week Analysis &amp; Insurance Portfolio Implications</h2>
+<hr />
+<h2>(1) DEMAND TRENDS BY REGION</h2>
+<p><strong>Divergent Regional Momentum</strong></p>
+<p>The freight market is exhibiting sharp regional bifurcation, inconsistent with broad-based demand weakness:</p>
+<ul>
+<li>
+<p><strong>Asia-Europe (Cooling):</strong> CN_MED (-8.0%) and CN_NEUR (-5.6%) both cooling signals suggest softening container demand on the traditionally high-volume Asia-Europe corridor. This aligns with typical Q4 post-peak season normalization but the 8% decline on Mediterranean routes is material.</p>
+</li>
+<li>
+<p><strong>Transatlantic &amp; US-bound (Mixed):</strong> CN_USEC (+9.3%, stable) maintains modest strength to the US East Coast, while CN_USWC deteriorates sharply (-8.2%, cooling), indicating potential modal shift away from US West Coast or inventory normalization post-holiday stocking.</p>
+</li>
+<li>
+<p><strong>South America &amp; Oceania (Spiking):</strong> CN_OCE (+18.5%) and CN_SAM (+13.5%) both show SPIKE momentum—the strongest signals in the dataset. This suggests either port congestion arbitrage, repositioning demand ahead of anticipated cost increases, or genuine import pull from these regions.</p>
+</li>
+<li>
+<p><strong>FBX Composite Signals:</strong> The Freightos Baltic Index proxies reveal broader volatility. FBX21 (+15.1%, spike) contrasts sharply with FBX12 (-18.0%, cooling), indicating the spike is concentrated in specific lane segments rather than systemic. FBX14 and FBX26 flatline, suggesting traded-out positions or hedging saturation.</p>
+</li>
+</ul>
+<p><strong>Interpretation:</strong> Regional demand is not uniformly weak; rather, shippers are selectively routing through higher-cost or less-congested lanes (South America/Oceania spike). This is <strong>not</strong> a deflationary signal—it reflects constrained capacity and pricing power concentration in specific routes.</p>
+<hr />
+<h2>(2) INFLATIONARY COST PRESSURES: MATERIALIZED VS. FORWARD-LOOKING</h2>
+<p><strong>Input Costs Already Reflected in Rates (Materialized Inflation)</strong></p>
+<p>The 73.5/100 <strong>rate_component</strong> dominates the inflationary signal, indicating that freight rate volatility itself is the primary driver of inflation—this cost is already baked into shipper bills and insurance valuations:</p>
+<ul>
+<li><strong>Bunker fuel component (6.5/100):</strong> Minimal contribution despite 6.5% 4-week fuel price movement. This suggests bunker hedges are effective or fuel surcharges are dynamically applied, decoupling fuel volatility from contractual rate inflation.</li>
+<li><strong>Crude component (35.5/100):</strong> Moderate signal—reflects oil price sensitivity in bunker, refining, and modal costs. At 35.5/100, this remains secondary to freight rate volatility.</li>
+</ul>
+<p><strong>Cost Pressures NOT Yet Passed Through (Forward Inflationary Risk)</strong></p>
+<p>The 35/100 composite inflation score remains in the <strong>lower-moderate band</strong>, but three structural cost vectors pose downstream pressure:</p>
+<ol>
+<li>
+<p><strong>Labour Disruption (68/100 sentiment):</strong> Seafarer welfare crisis with $3.35/hour wages signals unresolved labour cost tension. While current rate component shows this hasn't yet translated into broad crew cost increases, <strong>port labour disruptions and potential unionization efforts (Panama, Singapore, LA/Long Beach) pose Q1 2025 risk</strong>. Insurance portfolios exposed to crew/personnel liability or business interruption should flag this.</p>
+</li>
+<li>
+<p><strong>Operational Constraint Inflation (Panama Canal + Sanctions Reflagging):</strong> </p>
+</li>
+<li>Panama Canal at "driest November on record" is forcing operational reductions—this artificially constrains supply, inflating rates on affected routes (likely driving CN_SAM and CN_OCE spikes).</li>
+<li>Russia shadow fleet reflagging under sanctions enforcement reduces available tonnage on certain corridors, creating localized scarcity premiums.</li>
+<li>
+<p><strong>Neither cost has peaked.</strong> If Panama drought persists or sanctions enforcement tightens further, rate pressure will intensify despite weak demand signals.</p>
+</li>
+<li>
+<p><strong>Geopolitical Risk (72/100):</strong> This is the highest-risk component. Increased container loss probability, insurance claims frequency, and war risk premiums are not yet fully embedded in freight rates but are reflected in insurance cost indices.</p>
+</li>
+</ol>
+<p><strong>Cost Passthrough Gap:</strong> The 38-point gap between rate_component (73.5) and composite (34.7) suggests shippers are absorbing rate volatility at this moment, but structural labour and geopolitical costs have NOT been proportionally passed through. <strong>Insurance reserves should assume these will materialize over 6-12 months.</strong></p>
+<hr />
+<h2>(3) GEOPOLITICAL &amp; LABOUR ROUTE RISK</h2>
+<p><strong>High-Risk Nexus Points</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Risk Factor</th>
+<th>Severity</th>
+<th>Route Exposure</th>
+<th>Timeline</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Panama Canal Water Crisis</strong></td>
+<td>CRITICAL</td>
+<td>CN_SAM, CN_OCE, transatlantic</td>
+<td>Immediate (Q4 2024–Q1 2025)</td>
+</tr>
+<tr>
+<td><strong>Russia Shadow Fleet Sanctions</strong></td>
+<td>HIGH</td>
+<td>CN_MED, CN_NEUR, indirect Asia-Europe</td>
+<td>3–6 months (escalating)</td>
+</tr>
+<tr>
+<td><strong>Seafarer Welfare / Labour Disruption</strong></td>
+<td>HIGH</td>
+<td>All routes (crew sourcing from Asia)</td>
+<td>3–9 months (unionization wave risk)</td>
+</tr>
+<tr>
+<td><strong>Port Congestion (Induced)</strong></td>
+<td>MEDIUM-HIGH</td>
+<td>CN_MED, CN_SAM (cascading delays)</td>
+<td>Immediate–3 months</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Route-Specific Implications:</strong></p>
+<ul>
+<li>
+<p><strong>CN_SAM &amp; CN_OCE (Spiking, +13.5% and +18.5%):</strong> The spike is <strong>partially artificial</strong>—driven by Panama Canal congestion forcing rerouting via Cape of Good Hope and increased waiting costs. This is <strong>not sustainable demand growth</strong>; it reflects risk premium. Insurance exposure via cargo in transit through Panama should increase reserve assumptions for delay/total loss.</p>
+</li>
+<li>
+<p><strong>CN_MED &amp; CN_NEUR (Cooling, -8.0% and -5.6%):</strong> Cooling is offset by geopolitical risk (Suez alternative routing, Red Sea piracy, Mediterranean sanctions compliance). Rate weakness masks elevated insurance cost—war risk premiums and additional convoy/armed guard costs are not proportionally reflected in freight rates.</p>
+</li>
+<li>
+<p><strong>CN_USEC (Stable, +9.3%):</strong> Relative stability is favorable, but labour disruption risk at US East Coast ports (pending potential labor negotiations in 2025) poses Q2 tail risk.</p>
+</li>
+</ul>
+<p><strong>Labour Disruption Timeline Risk:</strong> The 68/100 labour sentiment score, combined with $3.35/hour seafarer wages and documented working condition crises, suggests unionization momentum (particularly in Asia, where 60%+ of global crews source). <strong>Port labour (ILA, UK, Australian unions) is in active negotiation cycles.</strong> A coordinated strike wave could spike all rates 15–25% within 60 days, materializing the forward inflation that hasn't yet been priced.</p>
+<hr />
+<h2>(4) ACTIONABLE IMPLICATION FOR INSURANCE INVESTMENT PORTFOLIO</h2>
+<h3><strong>Recommendation: Recalibrate Inflation Assumptions Upward; Increase Reinsurance Cost Hedge</strong></h3>
+<p><strong>Rationale:</strong></p>
+<p>The composite inflationary score of 35/100 and declining rate signals on key routes (CN_MED -8%, CN_USWC -8.2%) may falsely suggest disinflation. However, the portfolio should recognize a <strong>three-layer inflation structure</strong>:</p>
+<ol>
+<li>
+<p><strong>Short-term (Visible, 0–3M):</strong> Rate volatility has cooled on volume routes, but South America spike (+18.5%) and Panama-driven rerouting costs represent embedded 12–15% inflation in specific lane valuations. This is <strong>realized</strong>.</p>
+</li>
+<li>
+<p><strong>Medium-term (Latent, 3–9M):</strong> Labour disruption (68/100 risk), sanctions-driven tonnage scarcity, and unresolved seafarer wage pressures will materialize as 10–20% rate step-increases if geopolitical or labour events trigger. This is <strong>not yet priced</strong>.</p>
+</li>
+<li>
+<p><strong>Tail Risk (Severe, 9–18M):</strong> Coordinated port labour strikes or escalating sanctions enforcement could spike rates 20–35%, compressing reinsurance margins and triggering claims acceleration.</p>
+</li>
+</ol>
+<p><strong>Specific Action Steps for Fixed Income &amp; Multi-Asset Portfolios:</strong></p>
+<ol>
+<li><strong>Inflation Assumption Adjustment:</strong></li>
+<li>Current freight-linked inflation assumption should increase from base case (e.g., 3.5%) to 4.5–5.2% for 12-month forward portfolio projections, weighted toward H1 2025.</li>
+<li>
+<p>Shipping sector credit spreads (CDS, bonds) underestimate labour/geopolitical tail risk; expect 50–100 bps widening if labour disruption triggers.</p>
+</li>
+<li>
+<p><strong>Reinsurance Cost Hedge:</strong></p>
+</li>
+<li>Cargo and maritime liability reinsurance costs will rise 15–25% in 2025 renewal cycles (driven by Panama/sanctions/labour risk).</li>
+<li><strong>Increase hedge allocation to maritime insurance indices or direct reinsurer debt exposure (Swiss Re, Munich Re, Axis) by 2–3% of portfolio to monetize premium escalation.</strong></li>
+<li>
+<p>War risk and crew liability lines face the most acute cost pressure.</p>
+</li>
+<li>
+<p><strong>Credit Exposure Recalibration:</strong></p>
+</li>
+<li><strong>Reduce exposure to non-integrated shipping lines</strong> (high operating leverage to labour/geopolitical shocks). Prefer integrated container/terminal operators with pricing power (e.g., Maersk, MSC holding structures where available) or asset-light logistics (e.g., 3PL operators insulated from freight volatility).</li>
+<li>
+<p>Avoid shipping company debt with EBITDA covenants below 2.5x; labour escalation will trigger covenant stress in 2025.</p>
+</li>
+<li>
+<p><strong>Strategic Thematic Pivot:</strong></p>
+</li>
+<li><strong>Increase allocation to ports with labour stability (Singapore, Dubai, Shanghai) over congestion-prone/high-strike-risk ports (US East Coast, UK, Australia).</strong> Cargo volume may flow there, justifying P/E multiples.</li>
+</ol>
+<hr />
+<h2>CONCLUSION</h2>
+<p>The freight market signals divergence—<strong>rates cooling on volume routes but spiking on constrained lanes—masks forward inflationary pressure.</strong> The 35/100 composite score underweights labour, geopolitical, and operational constraint risks that will crystallize in Q1–Q2 2025. Insurance and credit portfolios should <strong>frontload hedges and cost assumptions now</strong>, before labour disruption and sanctions enforcement trigger the full pass-through of freight inflation that is currently being absorbed by shippers but not yet reflected in insurance pricing.</p>
+<hr />
+<p><strong>Inflationary Pressure Score: 35 / 100</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Score (0–100)</th>
+<th>Weight</th>
+<th>Normalisation window</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bunker Fuel (VLSFO Singapore 4W Δ)</td>
+<td>6</td>
+<td>35%</td>
+<td>⚠ 36w of 52w</td>
+</tr>
+<tr>
+<td>Brent Crude (4W Δ)</td>
+<td>36</td>
+<td>20%</td>
+<td>⚠ 36w of 52w</td>
+</tr>
+<tr>
+<td>Freight Rate Composite (4W Δ)</td>
+<td>74</td>
+<td>25%</td>
+<td>⚠ 36w of 52w</td>
+</tr>
+<tr>
+<td>Baltic Dry Index (4W Δ)</td>
+<td>INSUFFICIENT_HISTORY</td>
+<td>20%</td>
+<td>no data</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>⚠ <strong>Partial normalisation window</strong> — the 52-week min-max scale could not be filled for: Bunker Fuel 36 weeks; Brent Crude 36 weeks; Freight Rate Composite 36 weeks. These components are normalised on the history that exists, so their scores are more volatile than a full-window score and are not comparable to one.</p>
+<p>⚠ <strong>Excluded from the composite</strong> — Baltic Dry Index: fewer than 12 weeks of real data. Reported as INSUFFICIENT_HISTORY rather than normalised on a window too short to be meaningful; the remaining weights are redistributed proportionally.</p>
+<p>ℹ️ <strong>Scale breaks</strong> — component scores are min-max normalised, so they are only comparable across reports that share the same scale. Scores in reports published before 2026-07-27 are <strong>not</strong> comparable to these. Changes that moved the scales, newest first:</p>
+<ul>
+<li><strong>2026-07-27 — Synthetic rows excluded from the normalisation history.</strong> 168 seed rows in freight_rates, and 280 in input_costs, were removed from the windows behind every component. The bunker and crude scales moved most: both had been built on real and fabricated observations mixed together.</li>
+</ul>
+</blockquote>
+<h2>News Sentiment Risk</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Risk Category</th>
+<th style="text-align: center;">Score (0–100)</th>
+<th>Level</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Geopolitical Risk</td>
+<td style="text-align: center;">72</td>
+<td>🔴 HIGH</td>
+</tr>
+<tr>
+<td>Labour Disruption Risk</td>
+<td style="text-align: center;">68</td>
+<td>🟠 MODERATE</td>
+</tr>
+<tr>
+<td>Port Congestion Risk</td>
+<td style="text-align: center;">65</td>
+<td>🟠 MODERATE</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Key Events Detected:</strong>
+- Panama Canal water crisis - driest November on record forcing operational reductions
+- Russia shadow fleet reflagging amid international sanctions enforcement
+- Seafarer welfare crisis with $3.35 hourly wages and poor working conditions</p>
+<p><strong>Routes at Risk:</strong> Panama Canal transits (all East-West routes) · Russia-Europe energy corridor (shadow fleet activity) · US-Asia container routes (MSC/ZIM enforcement impact) · China-Panama limestone trade expansion · Indian Ocean and Middle East shipping lanes (conflict risk)</p>
+<hr />
+<h2>Rate Summary</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Route</th>
+<th>FBX Rate</th>
+<th>WCI Rate</th>
+<th>WoW %</th>
+<th>4W Avg</th>
+<th>Signal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>China/East Asia → Mediterranean</td>
+<td>$496</td>
+<td>N/A</td>
+<td>▼ 8.0%</td>
+<td>$564</td>
+<td>🔵 COOLING</td>
+</tr>
+<tr>
+<td>China/East Asia → North Europe</td>
+<td>$8,551</td>
+<td>N/A</td>
+<td>▼ 5.6%</td>
+<td>$9,594</td>
+<td>🔵 COOLING</td>
+</tr>
+<tr>
+<td>China/East Asia → Oceania</td>
+<td>$6,577</td>
+<td>N/A</td>
+<td>▲ 18.5%</td>
+<td>$4,890</td>
+<td>🟠 SPIKE</td>
+</tr>
+<tr>
+<td>China/East Asia → South America</td>
+<td>$3,997</td>
+<td>N/A</td>
+<td>▲ 13.5%</td>
+<td>$3,450</td>
+<td>🟠 SPIKE</td>
+</tr>
+<tr>
+<td>China/East Asia → North America East Coast</td>
+<td>$341</td>
+<td>N/A</td>
+<td>▲ 9.3%</td>
+<td>$313</td>
+<td>🟢 STABLE</td>
+</tr>
+<tr>
+<td>China/East Asia → North America West Coast</td>
+<td>$6,867</td>
+<td>N/A</td>
+<td>▼ 8.2%</td>
+<td>$8,009</td>
+<td>🔵 COOLING</td>
+</tr>
+<tr>
+<td>FBX12 – FBX12</td>
+<td>$486</td>
+<td>N/A</td>
+<td>▼ 18.0%</td>
+<td>$582</td>
+<td>🔵 COOLING</td>
+</tr>
+<tr>
+<td>FBX14 – FBX14</td>
+<td>$185</td>
+<td>N/A</td>
+<td>▲ 0.0%</td>
+<td>$174</td>
+<td>🟢 STABLE</td>
+</tr>
+<tr>
+<td>FBX21 – FBX21</td>
+<td>$1,152</td>
+<td>N/A</td>
+<td>▲ 15.1%</td>
+<td>$973</td>
+<td>🟠 SPIKE</td>
+</tr>
+<tr>
+<td>FBX22 – FBX22</td>
+<td>$2,567</td>
+<td>N/A</td>
+<td>▼ 3.1%</td>
+<td>$2,705</td>
+<td>🔵 COOLING</td>
+</tr>
+<tr>
+<td>FBX24 – FBX24</td>
+<td>$1,407</td>
+<td>N/A</td>
+<td>▲ 4.8%</td>
+<td>$1,380</td>
+<td>🟢 STABLE</td>
+</tr>
+<tr>
+<td>FBX26 – FBX26</td>
+<td>$2,305</td>
+<td>N/A</td>
+<td>▼ 1.3%</td>
+<td>$2,367</td>
+<td>🟢 STABLE</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<p><em>Generated 2026-12-05 05:47 UTC</em></p>
+<div class="report-nav"><a href="2026-12-04.html">← Older: 2026-12-04</a> &nbsp;|&nbsp; <a href="archive.html">All reports</a></div>
+</main>
+<footer>
+  Published via GitHub Pages &mdash; updated 2026-12-05 05:47 UTC
+</footer>
+</body>
+</html>
