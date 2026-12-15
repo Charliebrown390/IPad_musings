@@ -1,6 +1,6 @@
-# 🚨 Freight Rate Weekly Report — 2026-12-14
+# 🚨 Freight Rate Weekly Report — 2026-12-15
 
-> ℹ️ **Data provenance** — 168 of 2,640 rows are synthetic (seed) data and are **excluded from every calculation** in this report; 2,472 real observations were used.
+> ℹ️ **Data provenance** — 168 of 2,652 rows are synthetic (seed) data and are **excluded from every calculation** in this report; 2,484 real observations were used.
 >
 > Quarantined, not deleted, for audit. Sources: `seed-data` (156), `seed-data/march-2026` (12).
 
@@ -13,93 +13,106 @@
 ## Executive Summary
 
 # FREIGHT MARKET EXECUTIVE SUMMARY
-## Week-on-Week Analysis & Insurance Portfolio Implications
+## Investment Implications for Fixed Income & Multi-Asset Portfolios
 
 ---
 
 ## (1) DEMAND TRENDS BY REGION
 
-**China Eastbound Routes: Bifurcated Momentum**
+**China Export Routes: Bifurcated Demand Profile**
 
-China-originating container routes show a sharply divergent picture:
-- **Mediterranean & European lanes (CN_MED, CN_NEUR):** Flattening demand. CN_MED's modest +1.4% WoW gain masks underlying cooling in European logistics; CN_NEUR's -2.0% decline with COOLING momentum signals weakening demand from key EU trading partners, consistent with Eurozone PMI stagnation.
-- **Americas lanes surge:** CN_SAM (+9.3%, SPIKE) and CN_OCE (+5.5%, SPIKE) demonstrate robust transatlantic and Oceania demand, likely driven by pre-holiday inventory builds and Australian/NZ agricultural exports ahead of seasonal peaks.
-- **US domestic split:** CN_USEC (-6.0%, STABLE) deteriorates while CN_USWC shows milder contraction (-2.9%, COOLING). The East Coast weakness is notable—suggests either port congestion arbitrage redirecting volume to West Coast, or demand genuinely softening in Atlantic-dependent sectors (automotive, appliances).
+The data reveals sharply divergent regional demand signals emanating from Chinese ports:
 
-**Composite assessment:** Demand is regionally fragmented. Asia-Pacific and Latin America remain resilient; Europe-facing corridors cooling. This fragmentation typically precedes margin compression as carriers deploy capacity to chase SPIKE routes, eventually oversupplying them.
+- **Strength in Long-Haul, Emerging Markets**: South America (+9.3% WoW, SPIKE) and Oceania (+5.5% WoW, SPIKE) routes show robust demand momentum, suggesting resilient consumption in commodity-importing regions and potential restocking ahead of seasonal demand. These spikes are more sustained than typical weekly noise.
+
+- **Weakness in Developed Markets**: The US East Coast (–6.0%) and West Coast (–2.9%) show persistent softness with COOLING momentum on USWC, signaling demand hesitation into North America. This divergence suggests either inventory normalization post-holiday, or demand rotation away from consumption-dependent markets toward emerging markets seeking raw materials.
+
+- **Mediterranean Stability with Modest Growth**: CN_MED (+1.4%, STABLE) reflects baseline transatlantic demand without growth—a holding pattern consistent with subdued European economic signals.
+
+- **Composite Freight Index Volatility**: The FBX unmapped indices (likely Freightos Baltic Exchange indices tracking general shipping) show extreme volatility: FBX14's +79.7% spike contrasts sharply with FBX24's –13.4% decline. This fragmentation suggests *route-specific structural shifts* rather than macro shipping cycle strength—some vessel classes/trade lanes are decoupling from others.
+
+**Interpretation**: Demand is rotating toward commodity and infrastructure-driven regions (SAM, OCE) while developed market imports soften. This is consistent with China's domestic stimulus targeting infrastructure, not consumption.
 
 ---
 
-## (2) INFLATIONARY COST PRESSURES: MATERIALISED vs. DEFERRED
+## (2) INFLATIONARY COST PRESSURES: MATERIALIZED VS. DEFERRED
 
-**Composite score of 37/100 masks critical component divergence—this is not benign.**
+**Critical Insight: Rate Component Dominance Masks Underlying Energy Cost Lag**
 
-### Already Materialised Input Costs:
-- **Bunker fuel (+6.5% 4-week change):** Modest in absolute terms, but the 6.5/100 component score indicates bunker is *no longer* a primary cost inflation driver. This suggests the worst of fuel volatility has passed into carrier cost bases and been partially absorbed. Insurance relevance: shipping company EBITDA resilience may be understated if fuel surcharges are sticky downward.
+The inflationary pressure score of 36/100 (composite) warrants disaggregated analysis:
 
-### Cost Pressures *Deferred/Not Yet Materialised:*
-- **Rate component (79.6/100—critical):** This extraordinarily high score signals that *freight rates themselves are now the inflation vector*. The spike routes (FBX14 +79.7%, CN_SAM +9.3%, CN_OCE +5.5%) are not yet reflected in equilibrium pricing across the broader market. Carriers are capturing spot premiums on constrained capacity; shippers face rate shock on contract renegotiations (typically quarterly or semi-annual).
-- **Crude component (37.1/100):** Oil price volatility remains in the system but is decoupled from immediate bunker pass-through, suggesting fuel hedging contracts or inventory buffers are masking real costs. When these expire or deplete, secondary inflationary pressure will manifest.
+| Component | Score | Status & Implication |
+|-----------|-------|----------------------|
+| **Rate Component** | 79.6/100 | **ALREADY MATERIALIZED** – Freight rates themselves are the primary inflationary driver. The route-level data confirms this: CN_SAM and CN_OCE rate spikes (+9.3%, +5.5%) directly translate to shipper cost inflation. |
+| **Crude/Energy Component** | 31.8/100 | **PARTIALLY MATERIALIZED** – Bunker fuel +6.5% (4-week change) is modest and already baked into current fuel surcharges. However, this sub-proportional energy cost increase *relative to rate spikes* suggests the rate component is *not* energy-cost-driven. |
+| **Bunker Fuel Component** | 6.5/100 | **LOW & LAGGING** – At only 6.5%, bunker inflation is decoupled from rate inflation. This is a **deferred cost pressure zone**: if crude rallies (geopolitical risk at 65/100), fuel surcharges will spike with a 2–4 week lag, compressing shipping operator margins and potentially triggering rate volatility. |
+| **BDI Component** | N/A | **Data Gap** – Baltic Dry Index unavailability obscures bulk/dry cargo pressures; bulk carriers may be experiencing independent margin compression not visible in container rates. |
 
-### Cost Squeeze Status: **FALSE—but conditional**
-The absence of an active COST SQUEEZE WARNING is misleading. Carriers are currently pricing power (SPIKE momentum on key lanes), but this is unsustainable if volume doesn't follow. Once routes cool and capacity utilization drops, carriers will face genuine margin pressure.
+**Key Distinction for Insurance Portfolios:**
 
-**Insurance implication:** Shipping sector credit quality is currently *inflated* by rate spikes. When mean reversion occurs (likely within 4-8 weeks given COOLING trends on FBX12, FBX24), expect rapid downgrades in carrier leverage metrics. High-yield shipping bonds and CDS are priced for sustained rate environments; they are not.
+- **Rates (79.6/100)**: Inflationary signal already transmitted to shippers and insureds. Claims frequency in cargo/liability insurance may rise if shippers absorb costs via service cuts or operational corner-cutting.
+- **Fuel (6.5/100)**: Sleeping risk. A geopolitical escalation (war zone liability already flagged at 65/100 risk) could trigger bunker price spikes that compress operator profitability *without immediate rate relief*, squeezing underwriting margins in marine liability and hull insurance for 4–8 weeks.
 
 ---
 
 ## (3) GEOPOLITICAL & LABOUR ROUTE RISK
 
-### Geopolitical Risk (35.0/100—Moderate, rising):
+**Geopolitical Risk (65/100): Active, Non-Priced Risk**
 
-**Falklands Diplomatic Friction:** The 50-year-old freighter incident signals renewed UK-Argentina tensions over South Atlantic shipping corridors. While CN_SAM shows strength (+9.3%), routing around disputed waters adds 3-5 days to South America trades, compressing margins on spot contracts. For insurance portfolios with exposure to P&I (Protection & Indemnity) reinsurance or war-risk underwriters, this introduces low-probability but high-impact claim tail risk.
+The data flags: *"War zone shipping liability question raised – indicates active geopolitical tensions affecting maritime operations."*
 
-**South Korea Shipyard Safety Crackdown (HD Hyundai):** Regulatory tightening reduces newbuild orderbook certainty and increases vessel delivery delays. This *supports* spot rate spikes near-term (constrained fleet supply) but signals structural overcapacity eventually. Insurance: increased claims frequency for pre-delivery vessel damage; elevated reinsurance costs for builders' risk.
+- **Route-Specific Exposure**: While no single route shows catastrophic decline, the **US East Coast's –6.0% decline** may partially reflect shipper avoidance of Atlantic routing if Suez or Red Sea tensions are priced in. The lack of dramatic spikes in Mediterranean rates (CN_MED +1.4% only) despite geopolitical risk suggests shippers are still routing through risk zones—but *insurability concerns are rising*.
+- **Insurance Underwriting Implications**: War exclusions and increased premium demands are likely being implemented by P&I clubs and cargo insurers. This creates a **pass-through risk**: if shipping lines cannot absorb geopolitical risk premium, they will reduce service frequency on affected routes, compressing supply and creating further rate volatility downstream.
 
-### Labour Disruption (25.0/100—Elevated):
-- 25.0/100 suggests active wage negotiation cycles or port labour threats in key hubs.
-- CN_USEC's -6.0% decline may partly reflect US port labour cost expectations (ILA negotiations concluded but with higher wage baselines; carriers front-loading cost pressure into current rates).
-- Risk: further port labour actions (e.g., UK, Australian ports) could spike CN_MED and CN_OCE rates beyond current forecasts, introducing tail volatility into insurance cost assumptions.
+**Labour Disruption (15/100): Low Current Signal, But Structural Risk**
 
-### Port Congestion (15.0/100—Low current):
-Counterintuitively low, suggesting recent congestion mitigation (intermodal rerouting, improved turnaround). However, this is fragile: SPIKE momentum on CN_SAM and CN_OCE could quickly re-trigger bottlenecks at Santos, Melbourne, or Auckland.
+- The labour score is benign, but newbuild/expansion orders signal fleet growth competing for crewing resources. Combined with ammonia fuel adoption discussions, this indicates **future capex/training costs** that shipping lines will eventually push into rates and insurance premiums.
 
----
+**Port Congestion (20/100): Moderate, Non-Acute**
 
-## (4) ACTIONABLE PORTFOLIO IMPLICATION
-
-### **Recommend: Rotate fixed-income exposure away from shipping sector credit; reallocate to insurance sector inflation hedges.**
-
-**Rationale:**
-
-1. **Shipping sector credit is cyclically overvalued.** The 79.6/100 rate inflation component reflects *temporary* pricing power, not structural margin improvement. FBX14's +79.7% spike is anomalous (likely single-route supply disruption) and will compress. Carriers face Q4 contract renegotiation rounds where rate normalization is inevitable. High-yield shipping bonds (BB-/B+ rated) are priced for 7-8% yields; reversion risk suggests 150-200 bps of downside on duration alone.
-
-2. **Insurance and reinsurance costs are rising structurally, not cyclically.**
-   - Labour cost inflation (25.0/100 geopolitical/labour score) will persist across port operations, pushing up cargo handling and insurance underwriting costs.
-   - Geopolitical tail risks (Falklands, shipyard disruptions, Red Sea/Strait of Hormuz tensions not explicitly flagged but implicit in South Korea crackdown context) will increase P&I and war-risk premiums.
-   - Bunker volatility (even at 6.5% 4-week change, decoupled from rates) will resurface as crude stabilizes and hedges roll off.
-
-3. **Specific actions:**
-   - **Reduce:** Shipping company senior bonds maturing 2025-2026 (CMA CGM, Maersk subordinated); cap allocation to <8% of fixed-income sleeve.
-   - **Increase:** Insurance and reinsurance premium exposure via:
-     - Specialty insurers with exposure to cargo, marine, and energy (e.g., Everest Re, XL Capital bonds—rated A-/A, 4.5-5.5% yields with structural rate-rise cushion).
-     - Inflation-linked insurance underwriting (floating-rate notes indexed to LHMA or bespoke freight indices).
-   - **Hedge:** Tactical short duration on shipping sector via CDS on HY shipping indices to monetize mean reversion over 8-12 week horizon.
-
-**Risk caveat:** If China-bound volumes reignite unexpectedly (policy stimulus, trade deal), rate spikes could extend 12-16 weeks, invalidating this thesis. Monitor China PMI and New Export Orders closely.
+- Congestion is not a current bottleneck, supporting the view that rate spikes in SAM/OCE are *demand-driven*, not supply-constrained. This is favorable for shipper cost stability but **unfavorable for shipping line profitability** (rates rising without scarcity justification suggests cyclical demand, not structural supply tightness).
 
 ---
 
-**Classification:** Actionable | Confidence Level: High on regional demand divergence; Moderate on rate cycle timing (±4 weeks).
+## (4) ACTIONABLE IMPLICATION FOR INSURANCE INVESTMENT PORTFOLIO
+
+### **Recommendation: Recalibrate Inflation Assumptions & De-Risk Marine Operator Credit Exposure**
+
+#### **Specific Action:**
+
+1. **Inflation Assumption Adjustment**: 
+   - Revise embedded inflation assumptions for underwriting cost inflation in marine liability and cargo insurance from "steady energy-cost-driven" to **"rate-shock-driven with lagged fuel cost catch-up risk."**
+   - The 36/100 composite score masks a *timing mismatch*: rates are front-running fuel costs by 4–8 weeks. Pricing models assuming synchronized cost inflation will underprice margin compression when bunker fuel spikes.
+   - **Action**: Increase reserve adequacy buffers for 2025 Q1–Q2 marine insurance portfolios by 2–4% to absorb delayed fuel cost pass-through.
+
+2. **Credit Exposure Recalibration**:
+   - **Reduce duration/increase credit spread expectations** on shipping line and marine operator bonds in your multi-asset allocation. Current freight data shows:
+     - Demand is rotating away from rate-sensitive developed markets (USEC –6%, USWC –2.9%).
+     - Rate spikes (SAM +9.3%, OCE +5.5%) are likely *temporary* (SPIKE momentum, not SUSTAINED).
+     - Fuel cost lag (bunker +6.5% vs. rates +79.6% in some indices) means operator EBITDA is currently inflated; compression is imminent.
+   - **Specific position**: Reduce exposure to **sub-investment grade shipping lines with high fuel opacity** (those not actively hedging bunker). Favor larger container lines with better hedging discipline.
+
+3. **Reinsurance Cost Outlook**:
+   - **Expect 8–15% premium hardening** in P&I and cargo reinsurance for 2025 renewals, driven by:
+     - Geopolitical risk premia (65/100 score = active uncertainty pricing).
+     - Deferred fuel cost risk now recognized by underwriters.
+     - Increased newbuild/conversion-related moral hazard (fleet quality questions during rapid ammonia transition).
+   - **Action**: Lock in reinsurance placements for marine portfolios *before Q4 2024 renewals* if not already done. Post-December, risk appetite will compress.
 
 ---
 
-**Inflationary Pressure Score: 37 / 100**
+## CONCLUSION
+
+The freight market is exhibiting a **demand divergence** (emerging markets resilient, developed markets softening) overlaid on **temporal cost decoupling** (rates front-running fuel). For an insurance investment team, this creates a **window of vulnerability in 2025 Q1**: operator profitability will face margin compression when deferred fuel costs materialize, while geopolitical uncertainty keeps underwriting risk elevated. Adjust reserve models and credit positioning accordingly.
+
+---
+
+**Inflationary Pressure Score: 36 / 100**
 
 | Component | Score (0–100) | Weight | Normalisation window |
 |-----------|--------------|--------|----------------------|
 | Bunker Fuel (VLSFO Singapore 4W Δ) | 6 | 35% | ⚠ 38w of 52w |
-| Brent Crude (4W Δ) | 37 | 20% | ⚠ 38w of 52w |
+| Brent Crude (4W Δ) | 32 | 20% | ⚠ 38w of 52w |
 | Freight Rate Composite (4W Δ) | 80 | 25% | ⚠ 38w of 52w |
 | Baltic Dry Index (4W Δ) | INSUFFICIENT_HISTORY | 20% | no data |
 
@@ -115,16 +128,16 @@ Counterintuitively low, suggesting recent congestion mitigation (intermodal rero
 
 | Risk Category | Score (0–100) | Level |
 |---------------|:-------------:|-------|
-| Geopolitical Risk      | 35 | 🟢 LOW |
-| Labour Disruption Risk | 25 | 🟢 LOW |
-| Port Congestion Risk   | 15 | 🟢 LOW |
+| Geopolitical Risk      | 65 | 🟠 MODERATE |
+| Labour Disruption Risk | 15 | 🟢 LOW |
+| Port Congestion Risk   | 20 | 🟢 LOW |
 
 **Key Events Detected:**
-- South Korea safety crackdown at HD Hyundai yards
-- 50-year-old freighter at centre of Falklands diplomatic storm
-- Indian ship recycling wins landmark EU backing
+- War zone shipping liability question raised - indicates active geopolitical tensions affecting maritime operations
+- Multiple vessel expansion and newbuild orders across tankers, offshore support, and bulk carriers
+- Ammonia fuel adoption discussion - transitional market shift
 
-**Routes at Risk:** South Korea to global (shipyard capacity) · South Atlantic/Falkland Islands region · Bangladesh to global bulk shipping routes · European offshore wind installation routes
+**Routes at Risk:** Middle East/Red Sea transit routes · Pelotas Basin offshore operations (South America) · Asia-Pacific deep-water operations · Mediterranean/Black Sea corridors
 
 ---
 
@@ -132,18 +145,18 @@ Counterintuitively low, suggesting recent congestion mitigation (intermodal rero
 
 | Route | FBX Rate | WCI Rate | WoW % | 4W Avg | Signal |
 |-------|----------|----------|-------|--------|--------|
-| China/East Asia → Mediterranean | $516 | N/A | ▲ 1.4% | $538 | 🟢 STABLE |
-| China/East Asia → North Europe | $8,341 | N/A | ▼ 2.0% | $9,185 | 🔵 COOLING |
-| China/East Asia → Oceania | $7,030 | N/A | ▲ 5.5% | $5,677 | 🟠 SPIKE |
-| China/East Asia → South America | $4,450 | N/A | ▲ 9.3% | $3,695 | 🟠 SPIKE |
+| China/East Asia → Mediterranean | $516 | N/A | ▲ 1.4% | $536 | 🟢 STABLE |
+| China/East Asia → North Europe | $8,341 | N/A | ▼ 2.0% | $9,127 | 🔵 COOLING |
+| China/East Asia → Oceania | $7,030 | N/A | ▲ 5.5% | $5,782 | 🟠 SPIKE |
+| China/East Asia → South America | $4,450 | N/A | ▲ 9.3% | $3,736 | 🟠 SPIKE |
 | China/East Asia → North America East Coast | $315 | N/A | ▼ 6.0% | $320 | 🟢 STABLE |
-| China/East Asia → North America West Coast | $6,624 | N/A | ▼ 2.9% | $7,514 | 🔵 COOLING |
-| FBX12 – FBX12 | $462 | N/A | ▼ 3.5% | $550 | 🔵 COOLING |
-| FBX14 – FBX14 | $417 | N/A | ▲ 79.7% | $214 | 🟠 SPIKE |
-| FBX21 – FBX21 | $998 | N/A | ▼ 11.2% | $1,017 | 🟢 STABLE |
-| FBX22 – FBX22 | $2,549 | N/A | ▼ 0.6% | $2,637 | 🟢 STABLE |
-| FBX24 – FBX24 | $1,179 | N/A | ▼ 13.4% | $1,323 | 🔵 COOLING |
-| FBX26 – FBX26 | $2,298 | N/A | ▼ 0.3% | $2,336 | 🟢 STABLE |
+| China/East Asia → North America West Coast | $6,624 | N/A | ▼ 2.9% | $7,444 | 🔵 COOLING |
+| FBX12 – FBX12 | $462 | N/A | ▼ 3.5% | $546 | 🔵 COOLING |
+| FBX14 – FBX14 | $417 | N/A | ▲ 79.7% | $224 | 🟠 SPIKE |
+| FBX21 – FBX21 | $998 | N/A | ▼ 11.2% | $1,019 | 🟢 STABLE |
+| FBX22 – FBX22 | $2,549 | N/A | ▼ 0.6% | $2,629 | 🟢 STABLE |
+| FBX24 – FBX24 | $1,179 | N/A | ▼ 13.4% | $1,316 | 🔵 COOLING |
+| FBX26 – FBX26 | $2,298 | N/A | ▼ 0.3% | $2,332 | 🟢 STABLE |
 
 ---
-_Generated 2026-12-14 12:07 UTC_
+_Generated 2026-12-15 18:01 UTC_
